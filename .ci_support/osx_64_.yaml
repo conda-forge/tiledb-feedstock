@@ -1,25 +1,25 @@
-MACOSX_DEPLOYMENT_TARGET:
-- '12.0'
 MACOSX_SDK_VERSION:
 - '12.0'
+aws_c_common:
+- '1.0'
 aws_crt_cpp:
-- 0.42.3
+- 0.43.9
 aws_sdk_cpp:
-- 1.11.833
+- 1.11.931
 azure_core_cpp:
-- 1.16.3
+- 1.16.4
 azure_identity_cpp:
 - 1.13.3
 azure_storage_blobs_cpp:
-- 12.18.0
+- 12.19.0
 azure_storage_common_cpp:
-- 12.14.0
+- 12.15.0
 azure_storage_files_datalake_cpp:
-- 12.16.0
+- 12.17.0
 bzip2:
 - '1'
 c_blosc2:
-- '3.3'
+- '3.9'
 c_stdlib:
 - macosx_deployment_target
 c_stdlib_version:
@@ -35,7 +35,7 @@ curl:
 cxx_compiler:
 - clangxx
 cxx_compiler_version:
-- '21'
+- '22'
 fmt:
 - '12.1'
 libabseil:
@@ -43,13 +43,13 @@ libabseil:
 libcurl:
 - '8'
 libgoogle_cloud_devel:
-- '3.8'
+- '3.14'
 libgoogle_cloud_storage_devel:
-- '3.8'
+- '3.14'
 libwebp_base:
 - '1'
 lz4_c:
-- '1.10'
+- '1.11'
 macos_machine:
 - x86_64-apple-darwin13.4.0
 openssl:
