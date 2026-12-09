@@ -14,6 +14,7 @@ build:
   run_exports:
     # https://abi-laboratory.pro/?view=timeline&l=tiledb
     - {{ pin_subpackage('tiledb', max_pin='x.x') }}
+  error_overlinking: true
 
 requirements:
   build:
@@ -89,6 +90,10 @@ test:
     - test -e $PREFIX/lib/libcurl$SHLIB_EXT  # [not win]
     - if exist %LIBRARY_LIB%\\libcurl.lib (exit 0) else (exit 1)  # [win]
     - if exist %LIBRARY_BIN%\\libcurl.dll (exit 0) else (exit 1)  # [win]
+
+    # Report dynamic linking
+    - ldd ${PREFIX}/lib/libtiledb.so  # [linux64]
+    - otool -L ${PREFIX}/lib/libtiledb.dylib  # [osx]
 
 about:
   home: http://tiledb.io
