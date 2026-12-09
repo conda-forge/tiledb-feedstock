@@ -1,0 +1,60 @@
+aws_c_common:
+- '1.0'
+aws_crt_cpp:
+- 0.43.9
+aws_sdk_cpp:
+- 1.11.931
+azure_core_cpp:
+- 1.16.4
+azure_identity_cpp:
+- 1.13.3
+azure_storage_blobs_cpp:
+- 12.19.0
+azure_storage_common_cpp:
+- 12.15.0
+azure_storage_files_datalake_cpp:
+- 12.17.0
+bzip2:
+- '1'
+c_blosc2:
+- '3.9'
+c_stdlib:
+- vs
+capnproto:
+- 1.5.0
+channel_sources:
+- conda-forge
+channel_targets:
+- conda-forge main
+cxx_compiler:
+- vs
+cxx_compiler_version:
+- '2022'
+fmt:
+- '12.1'
+libabseil:
+- '20260526'
+libcrc32c:
+- '1.1'
+libcurl:
+- '8'
+libgoogle_cloud_devel:
+- '3.14'
+libgoogle_cloud_storage_devel:
+- '3.14'
+libwebp_base:
+- '1'
+lz4_c:
+- '1.11'
+openssl:
+- '3.5'
+spdlog:
+- '1.17'
+target_platform:
+- win-arm64
+tiledb:
+- '2.30'
+zlib:
+- '1'
+zstd:
+- '1.5'

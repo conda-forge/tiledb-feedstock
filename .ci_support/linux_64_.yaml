@@ -61,7 +61,7 @@ docker_image:
 fmt:
 - '12.1'
 libabseil:
-- '20260817'
+- '20260526'
 libcurl:
 - '8'
 libgoogle_cloud_devel:
@@ -85,4 +85,4 @@ tiledb:
 zlib:
 - '1'
 zstd:
-- '1.6'
+- '1.5'
