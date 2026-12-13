@@ -33,7 +33,7 @@ cxx_compiler_version:
 fmt:
 - '12.1'
 libabseil:
-- '20260817'
+- '20260526'
 libcrc32c:
 - '1.1'
 libcurl:
@@ -57,4 +57,4 @@ tiledb:
 zlib:
 - '1'
 zstd:
-- '1.6'
+- '1.5'
